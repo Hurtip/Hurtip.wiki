@@ -1,21 +1,21 @@
-# Documentação da Hurtip
+# Hurtip Documentation
 
-**Bem-vindo à documentação oficial da Hurtip.**
+**Welcome to the official Hurtip documentation.**
 
-Hurtip é uma linguagem de programação experimental construída em torno da simplicidade, clareza e versatilidade.
+Hurtip is an experimental programming language built around simplicity, clarity and versatility.
 
-## Documentação
+## Documentation
 
-- [[Primeiros Passos](https://github.com/joao01020/Hurtip/wiki/Home/Primeiros-Passos)](Primeiros-Passos)
-- [[Sintaxe da Linguagem](https://github.com/joao01020/Hurtip/wiki/Home/Sintaxe-da-Linguagem)](Sintaxe-da-Linguagem)
-- [[Variáveis e Tipos de Dados](https://github.com/joao01020/Hurtip/wiki/Home/Variaveis-e-Tipos-de-Dados)](Variaveis-e-Tipos-de-Dados)
-- [[Operadores](https://github.com/joao01020/Hurtip/wiki/Home/Operadores)](Operadores)
-- [[Controle de Fluxo](https://github.com/joao01020/Hurtip/wiki/Home/Controle-de-Fluxo)](Controle-de-Fluxo)
-- [[Funções](https://github.com/joao01020/Hurtip/wiki/Home/Funcoes)](Funcoes)
-- [[Arrays](https://github.com/joao01020/Hurtip/wiki/Home/Arrays-pt-BR)](Arrays-pt-BR)
-- [[Módulos e Importações](https://github.com/joao01020/Hurtip/wiki/Home/Modulos-e-Importacoes)](Modulos-e-Importacoes)
-- [[Bibliotecas Nativas](https://github.com/joao01020/Hurtip/wiki/Home/Bibliotecas-Nativas)](Bibliotecas-Nativas)
+- [[Getting Started](https://github.com/joao01020/Hurtip/wiki/Home/Getting-Started)](Getting-Started)
+- [[Language Syntax](https://github.com/joao01020/Hurtip/wiki/Home/Language-Syntax)](Language-Syntax)
+- [[Variables and Data Types](https://github.com/joao01020/Hurtip/wiki/Home/Variables-and-Data-Types)](Variables-and-Data-Types)
+- [[Operators](https://github.com/joao01020/Hurtip/wiki/Home/Operators)](Operators)
+- [[Control Flow](https://github.com/joao01020/Hurtip/wiki/Home/Control-Flow)](Control-Flow)
+- [[Functions](https://github.com/joao01020/Hurtip/wiki/Home/Functions)](Functions)
+- [[Arrays](https://github.com/joao01020/Hurtip/wiki/Home/Arrays)](Arrays)
+- [[Modules and Imports](https://github.com/joao01020/Hurtip/wiki/Home/Modules-and-Imports)](Modules-and-Imports)
+- [[Native Libraries](https://github.com/joao01020/Hurtip/wiki/Home/Native-Libraries)](Native-Libraries)
 
 ---
 
-**Idioma:** [[English](https://github.com/joao01020/Hurtip/wiki/Home/Home)](Home) | Português (Brasil)
+**Language:** English | [[Português (Brasil)](https://github.com/joao01020/Hurtip/wiki/Home/Home-pt-BR)](Home-pt-BR)
